@@ -9,3 +9,20 @@ import type { Day } from "./year";
 export function total(days: Day[]): number {
   return days.reduce((sum, day) => sum + day.count, 0);
 }
+
+//Svar: Den tar alla dagar från listan Day, lägger till den i sum och returnerar sum 
+
+export function activeDays(days: Day[]): number {
+  return days.filter((day) => day.count > 0).length;
+}
+
+// Old version, kept for reference:
+// export function activeDays(days: Day[]): number {
+//   let count: number = 0;
+//   days.forEach((day) => {
+//     if (day.count > 0) {
+//       count++;
+//     }
+//   });
+//   return count;
+// }

@@ -17,3 +17,5 @@ export type Year = {
   days: Day[]; // varje dag, i ordning
   repos: Repo[];
 };
+
+//Svar: De tre typerna är: Day, Repo och Year. Det är Day som säger hur många bidrag en dag har
